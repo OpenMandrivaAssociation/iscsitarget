@@ -13,6 +13,7 @@ Source2:	iscitarget-2.6.22.patch
 Source10:	%{name}.rpmlintrc
 Patch1:		iscsitarget-1.4.20.3-dkms.patch
 Patch2:		isciscsitarget-1.4.20.3-makefile.patch
+BuildRequires:	make
 BuildRequires:	kernel-devel
 
 %description
