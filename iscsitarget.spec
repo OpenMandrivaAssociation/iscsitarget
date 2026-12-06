@@ -65,8 +65,8 @@ dkms install -m %{name} -v %{version}-%{release} --rpm_safe_upgrade
 %prep
 %setup -q
 cp %{SOURCE2} patches/compat-mdv2008.patch
-%patch1 -p1 -b .dkms.orig
-%patch2 -p1 -b .makefile
+%patch 1 -p1 -b .dkms.orig
+%patch 2 -p1 -b .makefile
 
 find . -name .svn | xargs rm -rf
 
